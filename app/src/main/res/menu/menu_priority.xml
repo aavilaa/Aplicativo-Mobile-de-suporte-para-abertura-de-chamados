@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/priority_critica"
+        android:title="Crítica"/>
+    <item
+        android:id="@+id/priority_alta"
+        android:title="Alta"/>
+    <item
+        android:id="@+id/priority_media"
+        android:title="Média"/>
+    <item
+        android:id="@+id/priority_baixa"
+        android:title="Baixa"/>
+</menu>

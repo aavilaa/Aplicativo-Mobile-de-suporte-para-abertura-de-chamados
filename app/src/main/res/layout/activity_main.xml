@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5"
+    tools:context=".MainActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingBottom="32dp">
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/top_blue_card"
+                android:layout_width="0dp"
+                android:layout_height="200dp"
+                android:layout_marginStart="-16dp"
+                android:layout_marginEnd="-16dp"
+                app:cardBackgroundColor="#1976D2"
+                app:cardElevation="0dp"
+                app:cardCornerRadius="24dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent" />
+
+            <ImageView
+                android:id="@+id/iv_profile"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="32dp"
+                android:layout_marginEnd="24dp"
+                android:src="@drawable/ic_exit"
+                app:tint="@android:color/white"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:contentDescription="Ícone de Saída"
+                android:clickable="true"
+                android:focusable="true"/>
+
+            <TextView
+                android:id="@+id/tv_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Suporte Inteligente"
+                android:textColor="@android:color/white"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:layout_marginStart="24dp"
+                app:layout_constraintTop_toTopOf="@+id/iv_profile"
+                app:layout_constraintBottom_toBottomOf="@+id/iv_profile"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:text="Suporte Inteligente" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_main_content"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="80dp"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="8dp"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="24dp">
+
+                    <TextView
+                        android:id="@+id/tv_greeting"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Olá, Gustavo! 👋"
+                        android:textColor="@android:color/black"
+                        android:textSize="20sp"
+                        android:textStyle="bold"
+                        tools:text="Olá, Gustavo! 👋"
+                        android:drawablePadding="8dp"
+                        android:contentDescription="Olá, Gustavo!" />
+
+                    <TextView
+                        android:id="@+id/tv_question"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Precisa de ajuda com algo hoje?"
+                        android:textColor="#333333"
+                        android:textSize="16sp"
+                        android:layout_marginTop="4dp"
+                        tools:text="Precisa de ajuda com algo hoje?" />
+
+                    <Button
+                        android:id="@+id/btn_describe_problem"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="Descreva seu problema ou escolha uma das opções abaixo."
+                        android:textColor="#AAAAAA"
+                        android:textSize="14sp"
+                        android:gravity="start|center_vertical"
+                        android:backgroundTint="#F0F0F0"
+                        app:cornerRadius="12dp"
+                        android:paddingStart="16dp"
+                        android:paddingEnd="16dp"
+                        android:paddingTop="12dp"
+                        android:paddingBottom="12dp"
+                        app:rippleColor="#CCCCCC"
+                        style="@style/Widget.MaterialComponents.Button.TextButton"
+                        tools:text="Descreva seu problema ou escolha uma das opções abaixo." />
+
+                    <com.google.android.material.internal.FlowLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp">
+
+                        <Button
+                            android:id="@+id/btn_chip_computer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="8dp"
+                            android:text="PC Sem Acesso à Internet"
+                            android:textColor="#333333"
+                            android:backgroundTint="#E0E0E0"
+                            app:cornerRadius="8dp"
+                            android:minWidth="100dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            style="@style/Widget.MaterialComponents.Button" />
+
+                        <Button
+                            android:id="@+id/btn_chip_software"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginEnd="8dp"
+                            android:text="Computador Lento/Congelado"
+                            android:textColor="#333333"
+                            android:backgroundTint="#E0E0E0"
+                            app:cornerRadius="8dp"
+                            android:minWidth="100dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            style="@style/Widget.MaterialComponents.Button" />
+
+                        <Button
+                            android:id="@+id/btn_chip_printer"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="8dp"
+                            android:text="Impressora Não Está Imprimindo"
+                            android:textColor="#333333"
+                            android:backgroundTint="#E0E0E0"
+                            app:cornerRadius="8dp"
+                            android:minWidth="100dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            style="@style/Widget.MaterialComponents.Button" />
+
+                        <Button
+                            android:id="@+id/btn_chip_contact"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:layout_marginEnd="8dp"
+                            android:text="Esqueci Minha Senha de Rede/Sistema"
+                            android:textColor="#333333"
+                            android:backgroundTint="#E0E0E0"
+                            app:cornerRadius="8dp"
+                            android:minWidth="100dp"
+                            android:paddingStart="16dp"
+                            android:paddingEnd="16dp"
+                            style="@style/Widget.MaterialComponents.Button" />
+
+                    </com.google.android.material.internal.FlowLayout>
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tv_history_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Acompanhamento de Chamados"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginStart="16dp"
+                app:layout_constraintTop_toBottomOf="@id/cv_main_content"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:text="Acompanhamento de Chamados" />
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cv_history"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginTop="8dp"
+                app:cardBackgroundColor="@android:color/white"
+                app:cardCornerRadius="16dp"
+                app:cardElevation="4dp"
+                app:layout_constraintTop_toBottomOf="@id/tv_history_title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:id="@+id/call_1245"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Chamado #1245 – Aguardando retorno do usuário"
+                        android:textColor="#333333"
+                        android:textSize="14sp"
+                        android:drawableStart="@drawable/ic_history"
+                        android:drawablePadding="8dp"
+                        app:drawableTint="#1976D2"
+                        android:clickable="true"
+                        android:focusable="true"/>
+
+                    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E0E0E0" android:layout_marginTop="8dp" android:layout_marginBottom="8dp"/>
+
+                    <TextView
+                        android:id="@+id/call_1220"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Chamado #1220 – Resolvido ✔"
+                        android:textColor="#333333"
+                        android:textSize="14sp"
+                        android:drawableStart="@drawable/ic_history"
+                        android:drawablePadding="8dp"
+                        app:drawableTint="#1976D2"
+                        android:clickable="true"
+                        android:focusable="true"/>
+
+                    <Button
+                        android:id="@+id/btn_new_call"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="16dp"
+                        android:text="+ Abrir Novo Chamado"
+                        android:textColor="#1976D2"
+                        android:backgroundTint="#E0E0E0"
+                        app:cornerRadius="12dp"
+                        app:icon="@drawable/ic_add"
+                        app:iconTint="#1976D2"
+                        style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:id="@+id/tv_tools_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ferramentas de Apoio"
+                android:textColor="@android:color/black"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginTop="24dp"
+                android:layout_marginStart="16dp"
+                app:layout_constraintTop_toBottomOf="@id/cv_history"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:baselineAligned="false"
+                app:layout_constraintTop_toBottomOf="@id/tv_tools_title"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintEnd_toEndOf="parent">
+
+                <include layout="@layout/item_tool_card" android:id="@+id/tool_1"
+                    android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:layout_marginEnd="8dp" />
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

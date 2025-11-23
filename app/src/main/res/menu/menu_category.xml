@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/category_software"
+        android:title="Software"/>
+    <item
+        android:id="@+id/category_hardware"
+        android:title="Hardware"/>
+    <item
+        android:id="@+id/category_rede"
+        android:title="Rede"/>
+    <item
+        android:id="@+id/category_login"
+        android:title="Conta/Login"/>
+</menu>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AgileSupport</string>
+
+    <string-array name="urgency_levels">
+        <item>Baixa (Pode esperar)</item>
+        <item>Média (Impacto leve)</item>
+        <item>Alta (Parada de trabalho)</item>
+    </string-array>
+
+</resources>

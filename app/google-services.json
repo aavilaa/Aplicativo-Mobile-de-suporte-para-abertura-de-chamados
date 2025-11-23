@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "738886862489",
+    "project_id": "agilesupport-52ee2",
+    "storage_bucket": "agilesupport-52ee2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:738886862489:android:826b3395ca150cb6941a08",
+        "android_client_info": {
+          "package_name": "com.gustavo.agilesupport"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB5OLp9QMgnMojxJNn31t9IHEvLClb34mU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
